@@ -1,6 +1,8 @@
 parallel-write-stream
 =====================
 
+> **This package is no longer maintained.** It won't receive fixes, including security fixes.
+
 [![Build Status](https://travis-ci.org/mistakster/parallel-write-stream.svg?branch=master)](https://travis-ci.org/mistakster/parallel-write-stream)
 
 Parallel Write Stream is an abstract class which helps create kind of passthrough stream.
